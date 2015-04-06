@@ -9,3 +9,5 @@ Onliner вики
 [Scene Builder](http://www.oracle.com/technetwork/java/javafx/tools/index.html)
 ### Автоматизация сборки
 [Maven](https://maven.apache.org/)
+### Качество
+[SonarQube](http://www.sonarqube.org/)
